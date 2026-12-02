@@ -1,0 +1,19 @@
+1.-El paciente puede cancelar o reprogramar su cita con 24 horas de anticipación.	
+Funcional	
+Describe una acción que el sistema permite realizar al paciente.
+
+2.-El sistema debe soportar hasta 5,000 usuarios conectados al mismo tiempo sin caerse.	
+No funcional	
+Define la capacidad, rendimiento y estabilidad del sistema.
+
+3.-La aplicación debe estar disponible las 24 horas del día, los 7 días de la semana (99.9% de disponibilidad).	
+No funcional	
+Establece un requisito de disponibilidad y confiabilidad.
+
+4.-El médico puede descargar el historial clínico del paciente en formato PDF.	
+Funcional	
+Describe una función que el sistema debe ofrecer al médico.
+
+5.-Las contraseñas de los usuarios deben almacenarse encriptadas en la base de datos.	
+No funcional	
+Define un requisito de seguridad para proteger la información de los usuarios.

@@ -1,0 +1,21 @@
+Clasificación MoSCoW
+
+1. HU-A: Como estudiante, quiero ver el menú del día con precios para elegir qué comer.
+
+Must (Debe): Es indispensable que los estudiantes consulten el menú y los precios para decidir qué pedir.
+
+2. HU-B: Como estudiante, quiero pagar con tarjeta de crédito o débito dentro de la app.
+
+Could (Podría): El pago con tarjeta sería útil, pero puede dejarse para una versión posterior si inicialmente se permite pagar en efectivo.
+
+3. HU-C: Como estudiante, quiero personalizar el avatar de mi perfil con stickers.
+
+Won't (No se hará): La personalización del avatar no aporta valor esencial al proceso de pedidos y puede posponerse.
+
+4. HU-D: Como cocinero, quiero recibir la lista de pedidos nuevos en pantalla para prepararlos.
+
+Must (Debe): El cocinero necesita recibir los pedidos para prepararlos; sin esto, la operación principal de la app no funcionaría.
+
+5. HU-E: Como estudiante, quiero usar realidad aumentada para ver el plato en 3D sobre mi mesa.
+
+Won't (No se hará): La realidad aumentada es una función compleja, costosa y no necesaria para el MVP de una semana.

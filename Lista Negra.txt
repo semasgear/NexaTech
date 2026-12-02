@@ -1,0 +1,11 @@
+Listado de cosas que jamás se deben de compartir a una IA pública.
+
+1.- Credenciales, contraseñas, API keys, tokens, cadenas de conexión a bases de datos, llaves de acceso privadas o configuraciones de servidores.
+
+2.- Código fuente propietario, algoritmos, fórmulas, planes de negocio, precios, cotizaciones o lanzamientos sin anunciar.
+
+3.- Nombres completos, correos, teléfonos, direcciones, nóminas, RFC, CURP o expedientes de clientes, colaboradores, proveedores o socios sin una autorización especificada.
+
+4.- Documentos legales y financieros, contratos sin anonimizar, estados de cuenta, presupuestos reales, información fiscal o acuerdos de confidencialidad.
+
+5.- Imágenes de terminales, paneles de control o correos que muestren tokens, rutas internas, saldos o datos identificables en segundo plano.

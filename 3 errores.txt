@@ -1,0 +1,28 @@
+Redacción aportada por ChatGPT:
+
+# Nexa Tech – Análisis y control de ventas
+
+## Descripción del proyecto
+Nexa Tech es una empresa ficticia dedicada al empaquetado de galletas. Este proyecto busca mejorar la organización, el seguimiento y el análisis de las ventas mensuales y anuales mediante herramientas de hojas de cálculo e indicadores clave de desempeño (KPIs).
+
+## Objetivo
+Estructurar la información comercial de la empresa para facilitar el análisis de ventas, identificar tendencias, evaluar resultados y apoyar la toma de decisiones estratégicas.[1]
+
+## Herramientas utilizadas
+- Microsoft Excel[2]
+- Tablas dinámicas
+- Gráficos de análisis
+- Indicadores clave de desempeño (KPIs)
+
+## Alcance
+El proyecto contempla el análisis de ventas, seguimiento de resultados, identificación de tendencias[3] y generación de visualizaciones que permitan comprender el desempeño comercial de Nexa Tech.
+
+## Autor
+César Manuel  
+Licenciado en Mercadotecnia
+
+[1].En el README jamás se mencionó la identificación de tendencias, la evaluación de resultados y la toma de decisiones estratégicas.
+
+[2].No se mencionó explícitamente del uso de Microsoft Excel para las hojas de cálculo.
+
+[3].Nuevamente no se ha mencionado sobre la identificación de tendencias y el seguimiento de resultados.

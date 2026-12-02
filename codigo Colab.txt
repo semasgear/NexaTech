@@ -1,0 +1,43 @@
+import pandas as pd
+import numpy as np
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import mean_absolute_error, accuracy_score
+from sklearn.linear_model import LinearRegression, LogisticRegression
+ 
+# 1. Cargar datos (cambiar 'datos.csv' por el nombre de su archivo)
+df = pd.read_csv('datos_churn_vix_5000.csv')
+ 
+# 2. Definir variables (X = columnas predictoras, y = columna objetivo)
+# AJUSTAR ESTOS NOMBRES A LAS COLUMNAS DE SU EQUIPO
+X = df[['antiguedad_meses',
+'horas_visualizacion_mes',
+'dias_activos_mes',
+'contenidos_vistos',
+'pagos_fallidos',
+'dias_desde_ultimo_acceso',
+'renovaciones_realizadas']] 
+y = df['cancelo_membresia']
+ 
+# 3. Separar en entrenamiento (80%) y prueba (20%)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+ 
+# --- OPCIÓN A: SI SU PROBLEMA ES DE REGRESIÓN (Predecir un número) ---
+# modelo = LinearRegression()
+# modelo.fit(X_train, y_train)
+# predicciones = modelo.predict(X_test)
+ 
+# Línea base (predecir siempre el promedio)
+# linea_base = [y_train.mean()] * len(y_test)
+ 
+#print("Error del Modelo (MAE):", mean_absolute_error(y_test, predicciones))
+#print("Error Línea Base (MAE):", mean_absolute_error(y_test, linea_base))
+ 
+# --- OPCIÓN B: SI SU PROBLEMA ES DE CLASIFICACIÓN (Predecir categoría) ---
+#(Descomentar estas líneas y comentar las de Opción A si aplica)
+modelo = LogisticRegression()
+modelo.fit(X_train, y_train)
+predicciones = modelo.predict(X_test)
+moda = y_train.mode()[0]
+linea_base = [moda] * len(y_test)
+print("Exactitud del Modelo:", accuracy_score(y_test, predicciones))
+print("Exactitud Línea Base:", accuracy_score(y_test, linea_base))

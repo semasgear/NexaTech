@@ -1,0 +1,19 @@
+# Nexa Tech – Análisis y control de ventas
+
+## Descripción del proyecto
+Nexa Tech es una empresa ficticia dedicada al empaquetado de galletas. Este proyecto busca mejorar la organización, el seguimiento y el análisis de las ventas mensuales y anuales mediante herramientas de hojas de cálculo e indicadores clave de desempeño (KPIs).
+
+## Objetivo
+Estructurar la información comercial de la empresa para facilitar el análisis de las ventas mensuales y anuales.
+
+## Herramientas utilizadas
+- Tablas dinámicas
+- Gráficos de análisis
+- Indicadores clave de desempeño (KPIs)
+
+## Alcance
+El proyecto contempla el análisis de ventas y generación de visualizaciones que permitan comprender el desempeño comercial de Nexa Tech.
+
+## Autor
+César Manuel  
+Licenciado en Mercadotecnia
